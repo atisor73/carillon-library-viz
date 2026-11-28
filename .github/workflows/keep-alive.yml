@@ -19,8 +19,9 @@ jobs:
       run: |
         git commit --allow-empty -m "Keep repo active"
     - name: Push commit
-    run: |
-      git push origin HEAD:main
+      run: |
+        git push origin HEAD:main
+        
     # steps:
     #   - name: Checkout repo
     #     uses: actions/checkout@v4

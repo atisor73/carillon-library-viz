@@ -3,7 +3,7 @@ name: Empty Commit Push
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"  # every 24 hours
+    - cron: "0 */6 * * *"
 
 jobs:
   push:

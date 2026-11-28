@@ -346,6 +346,7 @@ with table_container:
             "style_sub",
             "pages",
             "duet",
+            "piece_type"
         ]
         st.dataframe(
             pieces[columns_to_show].reset_index(drop=True),
